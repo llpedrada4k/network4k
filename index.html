@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4k network</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Share Tech Mono', monospace;
+    }
+
+    body {
+      background: black;
+      color: #00ff88;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px #00ff88;
+    }
+
+    p {
+      font-size: 0.9rem;
+      margin-bottom: 25px;
+      opacity: 0.7;
+    }
+
+    .links a {
+      display: block;
+      margin: 12px 0;
+      padding: 14px;
+      border: 2px solid #00ff88;
+      border-radius: 10px;
+      color: #00ff88;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .links a::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: #00ff88;
+      transition: 0.3s;
+      z-index: 0;
+    }
+
+    .links a:hover::before {
+      left: 0;
+    }
+
+    .links a:hover {
+      color: black;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #00ff88;
+    }
+
+    .links a span {
+      position: relative;
+      z-index: 1;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.7rem;
+      opacity: 0.5;
+    }
+
+    @media (min-width: 768px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>llpedrada4k</h1>
+    <p>sergipe most wanted</p>
+
+    <div class="links">
+      <a href="https://open.spotify.com/intl-pt/artist/6CEOh1doCeUPjF5LtGB0R1" target="_blank"><span>Spotify</span></a>
+      <a href="https://soundcloud.com/llpedrada4k" target="_blank"><span>SoundCloud</span></a>
+      <a href="https://www.youtube.com/@llpedrada4000" target="_blank"><span>YouTube</span></a>
+      <a href="https://instagram.com/llpedrada4k" target="_blank"><span>Instagram</span></a>
+      <a href="https://x.com/llpedrada4k" target="_blank"><span>Twitter / X</span></a>
+          <a href="https://www.youtube.com/@prodllpedrada4k" target="_blank"><span>YouTube (Beats)</span></a>
+    </div>
+
+    <footer>
+      © 2026 llpedrada4k
+    </footer>
+  </div>
+</body>
+</html>
